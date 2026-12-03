@@ -1,0 +1,74 @@
+{
+  "started": "2026-12-02T09:23:49.481138+00:00",
+  "rounds": 10,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "llama_cpp_python": "0.3.19",
+  "fixture_sha256": "22249693611673816d79eabf59e2ae50a51312356923266be79a952d5ef83dc3",
+  "arms": [
+    "baseline",
+    "meko-semantic",
+    "meko"
+  ],
+  "arm_order": [
+    [
+      "baseline",
+      "meko-semantic",
+      "meko"
+    ],
+    [
+      "meko",
+      "baseline",
+      "meko-semantic"
+    ],
+    [
+      "meko-semantic",
+      "meko",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "meko",
+      "meko-semantic"
+    ],
+    [
+      "meko-semantic",
+      "baseline",
+      "meko"
+    ],
+    [
+      "meko",
+      "meko-semantic",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "meko-semantic",
+      "meko"
+    ],
+    [
+      "meko",
+      "baseline",
+      "meko-semantic"
+    ],
+    [
+      "meko-semantic",
+      "meko",
+      "baseline"
+    ],
+    [
+      "baseline",
+      "meko",
+      "meko-semantic"
+    ]
+  ],
+  "source_sha256": {
+    "relay.py": "7d743dd12d62ea236c2241813048280005f22a4421271c36b66921ef814da4f7",
+    "meko.py": "2c3829a41e1089521e7b13edcf85d3b09e042b6179c87ac91e833fbc864ca5d9",
+    "benchmark.py": "b8f0ebabb5154da9a0c642635f20a9eb65e289252d0d27cd8815b6c93240ca7d",
+    "data/manual.json": "c4df306db544daebbe3d2932a2ea1acfd62fad854c4336f6148ef69808eda854",
+    "data/specialist.json": "0d76c39ce98a77032f35b964c56bb11edfe9747a42f443a3e8908f2b0ac76906",
+    "data/gold.json": "06d5e033be299c6300a2c0c498afc2fb5d9edbed0f83601dabec9b8fa8ba8765"
+  }
+}

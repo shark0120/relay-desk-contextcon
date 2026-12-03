@@ -1,0 +1,882 @@
+{
+  "12dc3406-9aa3-4ebe-8f59-e0433e15623a": [
+    {
+      "id": "0c679fbf-3ac9-403d-b2cf-e1741093f8dc",
+      "agent_id": "Jules",
+      "conversation_id": "8610e35e86251740b2fa2d1fb739bf62",
+      "promoted_at": "2026-12-02T09:25:26.9529497Z",
+      "text": "{\"fix\": \"b1a4600cff854414908f6f6ad2e9fcb0\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "b1bf8c1c-52d2-4011-9278-edd65a7af10d",
+      "agent_id": "Ren",
+      "conversation_id": "1d978371d3c881994a95677a819ecea1",
+      "promoted_at": "2026-12-02T09:25:22.0194675Z",
+      "text": "{\"fix\": \"da3b089277ab4eb29437908b684441c4\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "b8bb646e-cf88-43f7-a78f-436c7917a10a",
+      "agent_id": "Mara",
+      "conversation_id": "87fe95584754578269f33d89a2d6ffe0",
+      "promoted_at": "2026-12-02T09:25:20.9808045Z",
+      "text": "{\"fix\": \"c32c388b09924efd9617dc487611c9fc\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "452fa391-61ce-49af-ad99-fba54d3f431f",
+      "agent_id": "Ren",
+      "conversation_id": "286384d6dbd6f17fe8463be4abf54c61",
+      "promoted_at": "2026-12-02T09:25:20.4886613Z",
+      "text": "{\"fix\": \"7504fbcb7f204e3181f13e4046a1e170\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "870d71b7-34d8-4e8d-8cb8-33652887bd83",
+      "agent_id": "Jules",
+      "conversation_id": "8bd1210601c8226ca4bbe4daf41c69ca",
+      "promoted_at": "2026-12-02T09:25:20.1030443Z",
+      "text": "{\"fix\": \"f3c3fc554b794bd382e1b6cb06430dc4\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "9fdb717e-1d71-4ec6-a7c6-e79febd00632",
+      "agent_id": "Mara",
+      "conversation_id": "bc0ab3f61b81a72dfdf3c8b1baa6286e",
+      "promoted_at": "2026-12-02T09:25:19.7339131Z",
+      "text": "{\"fix\": \"3e05ec06c48c4d179b4c55f873cf07fb\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "248175b7-4c5b-4e41-a676-68d58060961b": [
+    {
+      "id": "0c22f2fe-bb8e-4b7a-82a6-e00e7414abaf",
+      "agent_id": "Jules",
+      "conversation_id": "0a108780b95c979a1daa0222e9313ae8",
+      "promoted_at": "2026-12-02T09:26:00.8430144Z",
+      "text": "{\"fix\": \"57df7e2407304fc0a1138638a31590c7\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "7d3d87fe-a41d-4232-bdb5-a1bbccdd271d",
+      "agent_id": "Ren",
+      "conversation_id": "0c1839699badc93c860afa0a16ffaea4",
+      "promoted_at": "2026-12-02T09:25:59.1114067Z",
+      "text": "{\"fix\": \"05d3662ff6774109938b8f34da75ef38\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "f66aae7c-8930-4b04-920a-5c25cd6697cc",
+      "agent_id": "Mara",
+      "conversation_id": "cdf7fdd1c851ff07a9fa7aa2d5206a70",
+      "promoted_at": "2026-12-02T09:25:58.1634591Z",
+      "text": "{\"fix\": \"40131cfd2a6b42da8f08ad08f7f59ed5\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "66f075dc-0b4b-4ec3-b45e-fb66e02ad772",
+      "agent_id": "Ren",
+      "conversation_id": "718558f895bc66ac2a70dd591da24c35",
+      "promoted_at": "2026-12-02T09:25:57.6875963Z",
+      "text": "{\"fix\": \"62e16bf956fa40658ef2947d4084c7c3\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "96cdce4d-68d3-4b09-ae8f-48c48dfcc513",
+      "agent_id": "Jules",
+      "conversation_id": "b61ff2a5d3d7a202d73002f02be09f56",
+      "promoted_at": "2026-12-02T09:25:57.2594552Z",
+      "text": "{\"fix\": \"9720753917fd435d957f1b48690ca022\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "158e2a20-3858-42be-a7a6-96bea1a3ce59",
+      "agent_id": "Mara",
+      "conversation_id": "20fd46e5da19c871d574afc71e1bdb36",
+      "promoted_at": "2026-12-02T09:25:56.8801581Z",
+      "text": "{\"fix\": \"6dba6d3e357242d28c4b04df2eb5c94f\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "287cc8c8-ed93-415a-a266-4ccf14b0efe5": [
+    {
+      "id": "82fd0238-6447-44fd-b2d1-2ab0ed502137",
+      "agent_id": "Jules",
+      "conversation_id": "be682342b0de08e859bbfbfdd0588e9d",
+      "promoted_at": "2026-12-02T09:27:54.3362018Z",
+      "text": "{\"fix\": \"e1c622ecd0214708acbb6cadcf0a6fdd\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "76209da7-16ca-4a6d-8182-19dd0ecf880f",
+      "agent_id": "Ren",
+      "conversation_id": "d2e2a44517e5368a2c80c04404a32c26",
+      "promoted_at": "2026-12-02T09:27:52.5539801Z",
+      "text": "{\"fix\": \"8d5c2815e414483e94e54f0cf94cecd2\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "b9a64510-e558-476d-a767-6b9b1c43b3a3",
+      "agent_id": "Mara",
+      "conversation_id": "027f5eec6920513ca0f40884c1552fbf",
+      "promoted_at": "2026-12-02T09:27:51.0365266Z",
+      "text": "{\"fix\": \"272939aaf9e24a76867bb120c69a1df2\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "710cc7df-8e23-4e83-a749-1c7dd5d0e9d9",
+      "agent_id": "Ren",
+      "conversation_id": "969ec8184f3148674795a5bb9224ce0f",
+      "promoted_at": "2026-12-02T09:27:50.4116664Z",
+      "text": "{\"fix\": \"6ac811bc891e478fb06882353e41390c\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "02b73e8d-4bb3-4056-948b-0b4e0ccfbcc5",
+      "agent_id": "Jules",
+      "conversation_id": "5862132a7bdd6d264ccae7c1d6e8f459",
+      "promoted_at": "2026-12-02T09:27:49.9642789Z",
+      "text": "{\"fix\": \"9dbf9e65b9c6440ab4193fac19035b4a\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "b2aee1e3-25ed-4cc4-89d5-6d7ff0cccbde",
+      "agent_id": "Mara",
+      "conversation_id": "ddc2863dd129db88f5365aea9a813dd7",
+      "promoted_at": "2026-12-02T09:27:49.5672956Z",
+      "text": "{\"fix\": \"fce557fd37ee4dc795016dcd6c55be1a\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "2cf271e5-35e9-4243-8b33-e82922b74ed3": [
+    {
+      "id": "59b7bef3-c8ab-44d7-b9e8-b31fce30d34b",
+      "agent_id": "Jules",
+      "conversation_id": "7c0b0d1fd46f0482656302c1fb3baf2f",
+      "promoted_at": "2026-12-02T09:28:03.7393746Z",
+      "text": "{\"fix\": \"bcad1ea942024057909d67dad09e9856\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "da73e6fb-3d89-4f5b-bc07-7a1f124e5a47",
+      "agent_id": "Ren",
+      "conversation_id": "2818a25daf985c821e71be324d4e83be",
+      "promoted_at": "2026-12-02T09:27:58.5642752Z",
+      "text": "{\"fix\": \"83b13eb0ada94c36aead95283768758a\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "399a7ab4-d8db-48b2-9eba-c33c5269bc69",
+      "agent_id": "Mara",
+      "conversation_id": "cc82bd6c5235613617c854772ca0c593",
+      "promoted_at": "2026-12-02T09:27:57.5751829Z",
+      "text": "{\"fix\": \"c0e353b9a42b41cfa597e9125f76c2e9\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "1e6e6f2a-036d-4f90-a446-9bce5832d4e4",
+      "agent_id": "Ren",
+      "conversation_id": "633b44d8c62966e3dc7a5471a1f37da7",
+      "promoted_at": "2026-12-02T09:27:57.1274481Z",
+      "text": "{\"fix\": \"002428acd901444f8a02237e0d5f5575\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "4acacdc4-3506-47c9-813f-489dc48489cf",
+      "agent_id": "Jules",
+      "conversation_id": "0a69adeae4c84bac762aa76d76a7fc4d",
+      "promoted_at": "2026-12-02T09:27:56.7025485Z",
+      "text": "{\"fix\": \"dce198d733424f07b4d41a6cc597efb0\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "416119ac-801b-40f1-b29e-6a8d8f0f46e5",
+      "agent_id": "Mara",
+      "conversation_id": "1334729e218a078c9aa1a6ebf06bfb51",
+      "promoted_at": "2026-12-02T09:27:56.325596Z",
+      "text": "{\"fix\": \"532b53c11e2e406d8ebca41c4f9e00da\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "476f2e33-ec99-4d41-9dcb-7493c001d392": [
+    {
+      "id": "740f3116-74e2-4801-ad75-feefbb9b5de2",
+      "agent_id": "Jules",
+      "conversation_id": "fe41e66c78a02eaa21ba66a7ccc8bc77",
+      "promoted_at": "2026-12-02T09:24:18.9101642Z",
+      "text": "{\"fix\": \"8d7e5778056848da8488fba77e57b441\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "929c2499-6d83-4377-b46c-e25840cea487",
+      "agent_id": "Ren",
+      "conversation_id": "af397774ea01df43243adb4a04bdfe95",
+      "promoted_at": "2026-12-02T09:24:17.3543677Z",
+      "text": "{\"fix\": \"81787e2aed9544c483b878dd64d800d3\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "9eee53ff-f21c-445c-aacd-76b51ed5bca1",
+      "agent_id": "Mara",
+      "conversation_id": "7399df8513325e287780772a5e238a33",
+      "promoted_at": "2026-12-02T09:24:16.382052Z",
+      "text": "{\"fix\": \"0c67a6af545747f4bcde4a21e49199a2\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "9d00a5da-6658-4fbc-a6e8-fefafc4c1868",
+      "agent_id": "Ren",
+      "conversation_id": "063bf2ae5919c6083a8545a376628e63",
+      "promoted_at": "2026-12-02T09:24:15.9566499Z",
+      "text": "{\"fix\": \"39ef6a9af3ed46178f360718cdaeb839\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "1b1c28e0-9b5d-4e36-8798-6550afdc74b7",
+      "agent_id": "Jules",
+      "conversation_id": "caeec66c2aa65413932181e9608ae0eb",
+      "promoted_at": "2026-12-02T09:24:15.5551266Z",
+      "text": "{\"fix\": \"0166c43106264431916b4eb30fb57b76\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "a012604a-9a09-478d-9a8e-3c8c2e8b9094",
+      "agent_id": "Mara",
+      "conversation_id": "8d2cf4b8b17fd48c35420e3198d19b8a",
+      "promoted_at": "2026-12-02T09:24:15.1929745Z",
+      "text": "{\"fix\": \"cfe4cc799cc54623be870d4ae8982714\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "5020854e-1ba1-4769-a31f-a1a4af35abed": [
+    {
+      "id": "565eb496-c48d-4197-8d89-6075a94e8a9a",
+      "agent_id": "Jules",
+      "conversation_id": "8632b3cef6586529e9cb5f8632074bc5",
+      "promoted_at": "2026-12-02T09:25:17.8503459Z",
+      "text": "{\"fix\": \"37d4407e5491411684c1b3cbf0466af0\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "81cecd54-4a4b-4b42-b76c-f122c01fbab8",
+      "agent_id": "Ren",
+      "conversation_id": "82dcd7596bd5e6cea82bc7781d6d1f4a",
+      "promoted_at": "2026-12-02T09:25:16.247636Z",
+      "text": "{\"fix\": \"b0aee28ed73346cabd75b682de749a86\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "1220c519-713b-4356-9455-872252c48e98",
+      "agent_id": "Mara",
+      "conversation_id": "ee7e1b8c37fb9a9a3be7c2ddae9782fd",
+      "promoted_at": "2026-12-02T09:25:15.3051838Z",
+      "text": "{\"fix\": \"7802fc68fc6b4c0494b790a6e9d89e04\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "8625f3e4-2898-4e03-9cac-cd296335fd8d",
+      "agent_id": "Ren",
+      "conversation_id": "0cf0a63d260b1004c45bc9e157586a23",
+      "promoted_at": "2026-12-02T09:25:14.8302755Z",
+      "text": "{\"fix\": \"cbcb9a0b568b4922a7b241214290c53a\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "9f984af2-95ab-4061-ab14-44b386c77f61",
+      "agent_id": "Jules",
+      "conversation_id": "37c9c23a70d5b5ccf449164f51b3c311",
+      "promoted_at": "2026-12-02T09:25:14.4237411Z",
+      "text": "{\"fix\": \"1a52e6cd67b44c4ea77af1ba96f859ab\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "07e3d8a8-4425-4926-9162-9be9fcf32d9c",
+      "agent_id": "Mara",
+      "conversation_id": "86fa85c9619086915a5c78c119ce4f1e",
+      "promoted_at": "2026-12-02T09:25:14.0648461Z",
+      "text": "{\"fix\": \"26436507257f47dd897ad7a5662c8d5d\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "55480bab-0615-4e6b-b9da-f88366702f46": [
+    {
+      "id": "0f6ccb3b-8cf1-4a57-b4e7-dff99133923f",
+      "agent_id": "Jules",
+      "conversation_id": "c1b73c47919d2af715f4f6f318a234f3",
+      "promoted_at": "2026-12-02T09:24:55.4079929Z",
+      "text": "{\"fix\": \"94539e7f5bd943ef9e4f78f55decf277\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "1d88a7e9-9ed2-4944-b407-061b42bda7a4",
+      "agent_id": "Ren",
+      "conversation_id": "091e3aa864e77ed619d9a7b766648fe7",
+      "promoted_at": "2026-12-02T09:24:53.8834685Z",
+      "text": "{\"fix\": \"c796dc06e8794159a3132eb5a27c8542\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "aa4351b9-b77d-4357-bea5-cff2193b8850",
+      "agent_id": "Mara",
+      "conversation_id": "4390e7df126915c2f7287a9390881916",
+      "promoted_at": "2026-12-02T09:24:52.9254785Z",
+      "text": "{\"fix\": \"61c37ac17fd643938db0cf44631a3f46\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "b617e8af-8a81-4cbc-ab4a-36e95b5502b3",
+      "agent_id": "Ren",
+      "conversation_id": "7a5aa9cc08d363a87f3677f8fc31a2fc",
+      "promoted_at": "2026-12-02T09:24:52.4028298Z",
+      "text": "{\"fix\": \"ba9633c43c2d4fb9955dc478e0638012\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "204be8d7-aa5c-4d53-8882-6a1135bf0b48",
+      "agent_id": "Jules",
+      "conversation_id": "f6132c61634d9502ce7836cf67700a97",
+      "promoted_at": "2026-12-02T09:24:51.8930888Z",
+      "text": "{\"fix\": \"b6c054c224f448ec9c5d76c2954cede4\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "5217cd4d-2093-4492-af39-23a83d390716",
+      "agent_id": "Mara",
+      "conversation_id": "b2beb92f647d90012f8da30b23ab3c8b",
+      "promoted_at": "2026-12-02T09:24:51.4914559Z",
+      "text": "{\"fix\": \"5e9527209e8c4c7e9aef2cc79d568cbf\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "8d81a18f-63bb-410f-be85-a1cd10adbaff": [
+    {
+      "id": "aa11272a-669c-4f72-983a-ba0e2c4a0168",
+      "agent_id": "Jules",
+      "conversation_id": "0afe9a76e01dadeeb835cbcdc6a93c1f",
+      "promoted_at": "2026-12-02T09:27:20.9772278Z",
+      "text": "{\"fix\": \"7c187a9808fe439e96037526f9df4a3a\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "e35ce622-2d4f-456b-97ba-1ac2bba6932f",
+      "agent_id": "Ren",
+      "conversation_id": "6d2c72754c9b331188bd19cfd5292fa8",
+      "promoted_at": "2026-12-02T09:27:15.825007Z",
+      "text": "{\"fix\": \"2f191e1dcc4f4e04aea15ea467189234\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "30b49b7e-78cb-4bec-ae42-1b4fcbb86eee",
+      "agent_id": "Mara",
+      "conversation_id": "fe5781bc33bed04fe3d5c69731bde8cd",
+      "promoted_at": "2026-12-02T09:27:14.8057493Z",
+      "text": "{\"fix\": \"c5b6ff7a663b4a6cb02c03121e8664bf\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "c0599616-4cb6-4dcd-8083-dcf37adb7053",
+      "agent_id": "Ren",
+      "conversation_id": "3488a282edccebb46e3e1c97664782f4",
+      "promoted_at": "2026-12-02T09:27:14.3258604Z",
+      "text": "{\"fix\": \"6490822ee01642cca7d70302841ce376\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "7d87e078-a213-4be1-bc45-c981f97b00c9",
+      "agent_id": "Jules",
+      "conversation_id": "fd1ce3fa857b78744c0ec9376e044508",
+      "promoted_at": "2026-12-02T09:27:13.9098642Z",
+      "text": "{\"fix\": \"01d4315d7f54454a90b961c97a72b569\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "c7ada298-964c-4875-b1ee-e80e12cb001b",
+      "agent_id": "Mara",
+      "conversation_id": "370071b5ad3dff068f9757a9cc8e0ee1",
+      "promoted_at": "2026-12-02T09:27:13.5372545Z",
+      "text": "{\"fix\": \"c852ce3f64a84644af662fd1af2db737\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "8fad3263-196c-4fac-a7dd-293fb091704f": [
+    {
+      "id": "aadb39dc-17b9-427f-b974-03db8c60993b",
+      "agent_id": "Jules",
+      "conversation_id": "0bed76ac07d707b45ba0877912b9ab0d",
+      "promoted_at": "2026-12-02T09:24:47.7277073Z",
+      "text": "{\"fix\": \"6080d4fe6c4140dbbe5a9ce36a5d20fd\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "fbc83e93-1f51-4001-8ec8-6d1f133316a8",
+      "agent_id": "Ren",
+      "conversation_id": "2788cf17dee779b59fc5d70a7bf5cd04",
+      "promoted_at": "2026-12-02T09:24:42.7922591Z",
+      "text": "{\"fix\": \"fef52264b1204c18970c525c9017e99a\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "afdc8898-a27e-42c3-82fc-2a56ef036609",
+      "agent_id": "Mara",
+      "conversation_id": "389932072d066ba6dc7e5164469f8728",
+      "promoted_at": "2026-12-02T09:24:41.7705334Z",
+      "text": "{\"fix\": \"588f4c63a5d44483bc87ed3280789e34\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "f176f9e1-4979-42db-9971-3f96d7758add",
+      "agent_id": "Ren",
+      "conversation_id": "4b1c74a32629d78dba10546bedd9deba",
+      "promoted_at": "2026-12-02T09:24:41.244089Z",
+      "text": "{\"fix\": \"e96e6242d9084ded8e9d559348de8617\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "3d9a5072-51f7-4b9f-a3a8-442a13791b87",
+      "agent_id": "Jules",
+      "conversation_id": "d17017c962d31e2c916472741e636a63",
+      "promoted_at": "2026-12-02T09:24:40.8266963Z",
+      "text": "{\"fix\": \"ce764cbfe84145f0826eeb4754c5028b\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "21c5dab4-96c9-495f-b990-bbe9c81c6cad",
+      "agent_id": "Mara",
+      "conversation_id": "3507f0d705da2ca7427c87e7b55be4a5",
+      "promoted_at": "2026-12-02T09:24:40.4601398Z",
+      "text": "{\"fix\": \"5cf4e3d4df8b49c3b34607986e3156a2\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "98114b50-a8de-4b6e-9662-71c941ac72c9": [
+    {
+      "id": "1dc7d99a-296a-4a09-8852-9ae4946a5741",
+      "agent_id": "Jules",
+      "conversation_id": "0569dda3da9adca72fae14c970634ab3",
+      "promoted_at": "2026-12-02T09:24:05.5698095Z",
+      "text": "{\"fix\": \"e574d9ac5e464d489dae21a5185e0076\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "55417378-546a-4e8b-94f4-9ef6638a735f",
+      "agent_id": "Ren",
+      "conversation_id": "862b790286e82d25ba6d926233fb62d1",
+      "promoted_at": "2026-12-02T09:24:00.8831377Z",
+      "text": "{\"fix\": \"a7e474363a3c45dd88a81edd8bf06bc7\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "e3d46165-7c72-47de-9fa6-0f675e9b472f",
+      "agent_id": "Mara",
+      "conversation_id": "a8a1f947bbe58dcf9bf54cfb36b82961",
+      "promoted_at": "2026-12-02T09:24:00.0000129Z",
+      "text": "{\"fix\": \"dc372d77698244e28f83775d7ba607ba\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "6bc0c762-5794-459c-b0fa-7a930e5c6519",
+      "agent_id": "Ren",
+      "conversation_id": "88c6d76d58a9dd0630a91c07b671636f",
+      "promoted_at": "2026-12-02T09:23:59.5777632Z",
+      "text": "{\"fix\": \"09c44ea9206043cda8b10b67651ba520\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "7aa2addf-7968-42e4-8cf4-78e99e7cc2d6",
+      "agent_id": "Jules",
+      "conversation_id": "06a8cca3a3016e0f09929e2fde899d65",
+      "promoted_at": "2026-12-02T09:23:59.1972943Z",
+      "text": "{\"fix\": \"8f017dfde890459abbb0d55db4eb4ab2\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "1d29fb88-0ad6-41ab-bc8a-4ae4f778494f",
+      "agent_id": "Mara",
+      "conversation_id": "c67653374c3f8d4ffd895b2d24344579",
+      "promoted_at": "2026-12-02T09:23:58.8417043Z",
+      "text": "{\"fix\": \"c2343edb58ce469dba1d90a2af3718d6\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "a8acce0b-6d19-4560-9e01-590486377a97": [
+    {
+      "id": "13597e47-dc45-4751-a937-f29a8e92e81c",
+      "agent_id": "Jules",
+      "conversation_id": "d308d9ccc3ca202f943369ec942a1679",
+      "promoted_at": "2026-12-02T09:24:13.3216802Z",
+      "text": "{\"fix\": \"1412d8abbd5e4446bb8298dfef526b9b\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "957d7c76-fe23-4e5b-bb92-64d7dddfff77",
+      "agent_id": "Ren",
+      "conversation_id": "aec446794813346902fc23dfd11fe534",
+      "promoted_at": "2026-12-02T09:24:11.7153327Z",
+      "text": "{\"fix\": \"c38a4d60e58743039d614c35d1aa3464\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "35b4ada5-406b-4f67-a67e-149711eec049",
+      "agent_id": "Mara",
+      "conversation_id": "f33abb5ab05cd0960d3daf17c3d6f315",
+      "promoted_at": "2026-12-02T09:24:10.7850382Z",
+      "text": "{\"fix\": \"98179f3b55444bf5bd1810773bb96ba0\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "cdbc1a52-eebe-4246-9b50-f5658d07c2e5",
+      "agent_id": "Ren",
+      "conversation_id": "189d53b040776e1c18458857f8b52c27",
+      "promoted_at": "2026-12-02T09:24:10.3546852Z",
+      "text": "{\"fix\": \"4c71c400c07b4d63b8dd69634370a1e2\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "85ae7ccf-05c9-4dca-a3dc-6badd4a73191",
+      "agent_id": "Jules",
+      "conversation_id": "9089d75d148192a67b4597691d98083e",
+      "promoted_at": "2026-12-02T09:24:09.9065867Z",
+      "text": "{\"fix\": \"a80d0cdbe0e74495b56b59b81969847e\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "bb4c3e38-82d9-4073-86f3-0829577305da",
+      "agent_id": "Mara",
+      "conversation_id": "1bed14104ca945fed698e0be8e3e1130",
+      "promoted_at": "2026-12-02T09:24:09.4178611Z",
+      "text": "{\"fix\": \"4337e3b04b6546cdacb8ed09d10c4d66\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "ad6f39cf-acf0-4b3d-a7c5-19fd6fcdc6c2": [
+    {
+      "id": "b584d592-2b58-48d3-b61a-faeab9d15f2e",
+      "agent_id": "Jules",
+      "conversation_id": "d31a8302e39d5941167f765643a74100",
+      "promoted_at": "2026-12-02T09:26:10.9109591Z",
+      "text": "{\"fix\": \"b68950099fec484680cde71ba01c8881\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "a7f7f633-c152-4415-9b32-5ec103ff0a04",
+      "agent_id": "Ren",
+      "conversation_id": "f3e36b4d92c7a09f017e00b609448bf1",
+      "promoted_at": "2026-12-02T09:26:05.9981371Z",
+      "text": "{\"fix\": \"c2b44dc67bcc4e43b0fb6c7d4f6f2b67\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "6e072299-272c-4750-b6bd-ab314eed07ae",
+      "agent_id": "Mara",
+      "conversation_id": "05ae06241b1b84033da0dd921b68d77d",
+      "promoted_at": "2026-12-02T09:26:04.894302Z",
+      "text": "{\"fix\": \"54879a12351d47238d1d3d6215801611\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "73a433fd-99f8-4bfa-b696-c7e1894e85d6",
+      "agent_id": "Ren",
+      "conversation_id": "ce0c65b9e32841e2d892962c41a9bd0a",
+      "promoted_at": "2026-12-02T09:26:04.2406766Z",
+      "text": "{\"fix\": \"9d0f8a468bcd47d896f2ee8b7f8107e9\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "20773c1c-fc13-47fb-9807-2e45ec5f3bd0",
+      "agent_id": "Jules",
+      "conversation_id": "c7a2ee15d61caf6a2eb59ba7cfe8e134",
+      "promoted_at": "2026-12-02T09:26:03.5725739Z",
+      "text": "{\"fix\": \"29ccc2650c7f4b0499aa21ff9769d888\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "fc1b4a2e-de32-435b-b8c8-834156e536d5",
+      "agent_id": "Mara",
+      "conversation_id": "f2acf6be7c3be389de2ad26c1ab54cf7",
+      "promoted_at": "2026-12-02T09:26:02.9764193Z",
+      "text": "{\"fix\": \"ff7e1edb662447979c5d0f94b1470b6e\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "b03f63a6-283c-49b7-b850-a19dd1a08253": [
+    {
+      "id": "2cc49fbf-feed-4d8b-a8a4-5e6bea76390c",
+      "agent_id": "Jules",
+      "conversation_id": "a185a909c7d21548e139fa0d4091e0d9",
+      "promoted_at": "2026-12-02T09:24:36.7391534Z",
+      "text": "{\"fix\": \"a9faa740434b4bca821cb6024594fbf3\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "a9031e40-ebd5-423b-b453-25f1d401c728",
+      "agent_id": "Ren",
+      "conversation_id": "31415496b1664ba78ad5815ea5ca943b",
+      "promoted_at": "2026-12-02T09:24:31.8614127Z",
+      "text": "{\"fix\": \"d8ea165f05a147db810563f804721c87\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "d5ecda0a-cab6-4eb1-a5e9-522c04346525",
+      "agent_id": "Mara",
+      "conversation_id": "60958300cbd289187b2aa064b103a965",
+      "promoted_at": "2026-12-02T09:24:30.9808373Z",
+      "text": "{\"fix\": \"43080a0b3dad473c9baac75598639a9d\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "0766f277-a39a-4ee8-942e-e95d1ec77437",
+      "agent_id": "Ren",
+      "conversation_id": "28fb577e0c82ed914f082a4dc72115c0",
+      "promoted_at": "2026-12-02T09:24:30.525706Z",
+      "text": "{\"fix\": \"8adae3b125db4639846c72ab1739860e\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "9fb52e1f-6aff-4920-9055-9084d1eac13f",
+      "agent_id": "Jules",
+      "conversation_id": "e7068b227d0c07e2aa6057d6840ca849",
+      "promoted_at": "2026-12-02T09:24:30.1236252Z",
+      "text": "{\"fix\": \"1ab380457d4045fbacd93ce3f9778346\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "ba117f07-348d-424d-9573-7c6a3c9c10de",
+      "agent_id": "Mara",
+      "conversation_id": "1b285063f81d22a7af96e09cd5a2b5ef",
+      "promoted_at": "2026-12-02T09:24:29.7749195Z",
+      "text": "{\"fix\": \"27eaf309a354448787f914b861ffb2f4\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "b0b95504-025d-4704-9040-e24078f31ee0": [
+    {
+      "id": "1fda260f-5f21-445e-b6ce-dc18456f02ea",
+      "agent_id": "Jules",
+      "conversation_id": "5d4bd59a64aaadcceb1751c87cc092b6",
+      "promoted_at": "2026-12-02T09:26:38.7336144Z",
+      "text": "{\"fix\": \"da4c82e65bc8429292cb532189252fc8\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "0669ce95-ce56-4f0b-9ed5-d710f6427ec9",
+      "agent_id": "Ren",
+      "conversation_id": "ef69cf448b606cadbfdd91d8eaf5ecdc",
+      "promoted_at": "2026-12-02T09:26:33.8904023Z",
+      "text": "{\"fix\": \"b3b182c5743e4d08939e8ee5dd23ec23\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "6cd41c4c-534d-4ccd-be13-55e781dc4b34",
+      "agent_id": "Mara",
+      "conversation_id": "f93ddf0ff95095cef19d0c2335437f1c",
+      "promoted_at": "2026-12-02T09:26:32.8839017Z",
+      "text": "{\"fix\": \"2f35f8fe43b94581ae8efd4441ddabe5\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "bb793c1c-b13c-4e26-9b28-d6358569a4c8",
+      "agent_id": "Ren",
+      "conversation_id": "c74d4becbb934f25f4354bfcbcbf3027",
+      "promoted_at": "2026-12-02T09:26:32.4225774Z",
+      "text": "{\"fix\": \"075abea683b742459c7d652bf8545b61\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "d63398f9-7c0c-447e-98af-4182b7d30fc5",
+      "agent_id": "Jules",
+      "conversation_id": "cdb437b26fc7714335a5e2afed5e7028",
+      "promoted_at": "2026-12-02T09:26:32.0149877Z",
+      "text": "{\"fix\": \"a0ef5c52ff6546c789f7a76de3719038\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "af7de278-627f-4759-ad6d-ea64248813d9",
+      "agent_id": "Mara",
+      "conversation_id": "cff879a4364d9c4707c4a9cd2a329580",
+      "promoted_at": "2026-12-02T09:26:31.6567495Z",
+      "text": "{\"fix\": \"ffc6e6df136b4681b33df4c6665b95a6\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "b9393811-1e71-4dc7-b9cd-e1c05a01724d": [
+    {
+      "id": "f0ab30ea-a668-4ef1-bfa6-34556249a3bc",
+      "agent_id": "Jules",
+      "conversation_id": "574974a65c4bb062c9c8cea646625e18",
+      "promoted_at": "2026-12-02T09:26:46.1988713Z",
+      "text": "{\"fix\": \"d5d8b79bab4f4893beca1f9179c49081\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "ffe43792-733e-4311-82ce-746aa7c826ae",
+      "agent_id": "Ren",
+      "conversation_id": "f1123fe49915bdd92d2707c1c18c30a2",
+      "promoted_at": "2026-12-02T09:26:44.6222725Z",
+      "text": "{\"fix\": \"c6662b9e112844cca19f82a0a39a1be8\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "ecd8e41b-9478-435c-8327-e3f0990266f5",
+      "agent_id": "Mara",
+      "conversation_id": "fda33c4237c878462cd4aaa1b8377531",
+      "promoted_at": "2026-12-02T09:26:43.5886351Z",
+      "text": "{\"fix\": \"763299b0d84844c4a9d6f8f1380dae5f\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "6da9f541-46c8-4b06-adec-5441ea67f9f3",
+      "agent_id": "Ren",
+      "conversation_id": "310b4a95eec6796fb95054fa0009cd9b",
+      "promoted_at": "2026-12-02T09:26:43.1780142Z",
+      "text": "{\"fix\": \"eabb86c6df6341669a04ead30c0b7d2a\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "d6df19d9-7dc6-4a3e-850d-ba295459ae66",
+      "agent_id": "Jules",
+      "conversation_id": "69e954a50a1c6a7c145c39e0590e2c67",
+      "promoted_at": "2026-12-02T09:26:42.7813568Z",
+      "text": "{\"fix\": \"41455e35b26d40008fa479200b8757b4\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "f2d64d48-b628-4e8f-8d3c-e44bdebedf37",
+      "agent_id": "Mara",
+      "conversation_id": "4c8dae4a1b9bda5068f1508e88181312",
+      "promoted_at": "2026-12-02T09:26:42.4128012Z",
+      "text": "{\"fix\": \"d9c48ff1adb148dc8ebec78040aef106\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "c057d558-ce95-40ae-9424-1a7ebf6ac114": [
+    {
+      "id": "9992690d-abea-4922-9998-08c2294e91b3",
+      "agent_id": "Jules",
+      "conversation_id": "06cd107923f8811631715acce9fdef4e",
+      "promoted_at": "2026-12-02T09:25:54.8373985Z",
+      "text": "{\"fix\": \"fa140cf638bd432fa10eb61f4d222f3e\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "4c8247e3-bbcc-42b7-8acd-c7072d58f316",
+      "agent_id": "Ren",
+      "conversation_id": "bad50c3b58e0d1230c8b78e2d742e62e",
+      "promoted_at": "2026-12-02T09:25:53.2831051Z",
+      "text": "{\"fix\": \"70d7c191ed164a3ca78d68bc06f1e23b\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "aef56b3b-f6d7-4795-88b4-61a5934c6122",
+      "agent_id": "Mara",
+      "conversation_id": "04113c26b2e4119c9569ba68d8be31df",
+      "promoted_at": "2026-12-02T09:25:52.3545717Z",
+      "text": "{\"fix\": \"303dd80e6109434082b7dcfd55746678\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "e639cc98-e420-48c8-a34a-89c2c17bb3dc",
+      "agent_id": "Ren",
+      "conversation_id": "15c81d2dbea32b73decda4efeff0990b",
+      "promoted_at": "2026-12-02T09:25:51.877577Z",
+      "text": "{\"fix\": \"fa681229410942bcb2891fc8eda6c5ee\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "6d5372bc-8461-4558-9160-2fb8ecd571b6",
+      "agent_id": "Jules",
+      "conversation_id": "cf452fc7295ade6e1f3b3a7a3746acc8",
+      "promoted_at": "2026-12-02T09:25:51.433456Z",
+      "text": "{\"fix\": \"ca56aa5af9754ab39d0e7f23e5f10f20\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "48514f2f-6656-4954-adec-28710b3ecda8",
+      "agent_id": "Mara",
+      "conversation_id": "f8441a6c8461247c1f8674d4de7cbaab",
+      "promoted_at": "2026-12-02T09:25:51.0234112Z",
+      "text": "{\"fix\": \"dbd8eef7391842afa71531f902e99c5d\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "cadbe99d-9d7f-4009-ad1b-9be1ecbe5724": [
+    {
+      "id": "b0e355d6-a85f-4c3f-8cf7-09a197d64bbe",
+      "agent_id": "Jules",
+      "conversation_id": "bdb66c1eb913e271b10ac9247662bba5",
+      "promoted_at": "2026-12-02T09:26:52.1145856Z",
+      "text": "{\"fix\": \"04b2d5a1ad524e99b2231226ff90cb7f\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "0f0a75e3-845b-4a94-8e60-f5791da5926e",
+      "agent_id": "Ren",
+      "conversation_id": "09e8fc359fd653708ec3e91ee697a9c6",
+      "promoted_at": "2026-12-02T09:26:50.5490175Z",
+      "text": "{\"fix\": \"41eb571ca3d145699a488e89a56f14c6\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "7228ccd9-85bb-448f-92dd-bd1122828f2a",
+      "agent_id": "Mara",
+      "conversation_id": "2f23bd5f7250e70c8d45a3915d7b6145",
+      "promoted_at": "2026-12-02T09:26:49.5935847Z",
+      "text": "{\"fix\": \"06409992e2bb45ac80f7c145ccb53660\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "0c03ff45-87ba-4abd-8ea4-019c606703fc",
+      "agent_id": "Ren",
+      "conversation_id": "9100610efb7ec35d098ff38242d56476",
+      "promoted_at": "2026-12-02T09:26:49.1591841Z",
+      "text": "{\"fix\": \"ccb0ca4143744807804eab2dcb57b3a6\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "f6719abf-a1cf-4f13-bd6f-4e38682ad383",
+      "agent_id": "Jules",
+      "conversation_id": "9e1b009378d888442e27fa2d2cf2da33",
+      "promoted_at": "2026-12-02T09:26:48.7367065Z",
+      "text": "{\"fix\": \"c6cfb47b6eaa4fa5aea88a48cc707b98\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "5c145d90-69f1-4558-a34d-283fa82881fd",
+      "agent_id": "Mara",
+      "conversation_id": "8bfc1e9c7c498a2c61112feba0a308ef",
+      "promoted_at": "2026-12-02T09:26:48.3508168Z",
+      "text": "{\"fix\": \"520475c25ddd495585d6e94279e6bb22\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "cf5a38c3-5559-47f9-b45c-1381da3340ee": [
+    {
+      "id": "a2d00c07-219f-4951-a5b2-4df9b5d4de32",
+      "agent_id": "Jules",
+      "conversation_id": "0b780d16f110fc728bb2415b7c9ff9eb",
+      "promoted_at": "2026-12-02T09:25:37.7057852Z",
+      "text": "{\"fix\": \"dcad3e53c31647499285b6c728a9dd7b\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "7e200139-a934-4f52-a1fa-f730fecec941",
+      "agent_id": "Ren",
+      "conversation_id": "04ed70050fd891b9c723388d91843bbd",
+      "promoted_at": "2026-12-02T09:25:32.8554177Z",
+      "text": "{\"fix\": \"d01e61b6550645e48971967c8d768060\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "8ca9a610-5bbf-4de3-9f1d-7c66bf6f95b9",
+      "agent_id": "Mara",
+      "conversation_id": "90e73fa9e7d690605c9d1567a9c4ec26",
+      "promoted_at": "2026-12-02T09:25:31.9309663Z",
+      "text": "{\"fix\": \"af033870db224cde8a455c2477771a7c\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "0b52d43b-2019-4ed3-85fe-57f9c23b3ad3",
+      "agent_id": "Ren",
+      "conversation_id": "407e564a9c1d1687dc4f27c3583681e3",
+      "promoted_at": "2026-12-02T09:25:31.4916504Z",
+      "text": "{\"fix\": \"6c0aaedcfa13445fa897774341bf7abb\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "014d5fd0-3772-4388-8b35-cba4f0b94389",
+      "agent_id": "Jules",
+      "conversation_id": "b49e87b9052cb34975debde3977f587f",
+      "promoted_at": "2026-12-02T09:25:31.1124086Z",
+      "text": "{\"fix\": \"4394f942615349f586ef80b66207e870\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "0cfd1f1a-ea98-48c7-b84d-65b65cc4551d",
+      "agent_id": "Mara",
+      "conversation_id": "536e17cff8455ff8ef9cd017cce15545",
+      "promoted_at": "2026-12-02T09:25:30.7514253Z",
+      "text": "{\"fix\": \"564681012d5540ada4950a72f0802268\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "dad288b2-c2ae-4066-b6e7-c6289d9f9e87": [
+    {
+      "id": "d9345b29-3f8a-411b-aacf-c7fbebf9a768",
+      "agent_id": "Jules",
+      "conversation_id": "9b9450cd8a63ea6c604193ec14c5df43",
+      "promoted_at": "2026-12-02T09:27:29.0307828Z",
+      "text": "{\"fix\": \"b58e0ec44656441c9d8e4e648763760f\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "5168090d-43dc-44ff-9d40-907bbd7261ff",
+      "agent_id": "Ren",
+      "conversation_id": "da0d2032458a60b89b4346c3cf750778",
+      "promoted_at": "2026-12-02T09:27:27.3558077Z",
+      "text": "{\"fix\": \"366530c8cda0442eb236fc46b7031ccc\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "6cfc17ca-401b-4e6b-a9aa-042ff04795d7",
+      "agent_id": "Mara",
+      "conversation_id": "9da8dac77540af5a0d9a6af4c0bd7020",
+      "promoted_at": "2026-12-02T09:27:26.3037438Z",
+      "text": "{\"fix\": \"8f7ea9b34add47af94c4f31fa4cad835\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "3d2bf4b2-9ec3-4e9b-99eb-e0ba6d70de10",
+      "agent_id": "Ren",
+      "conversation_id": "ce6dd878cf30a54f68e8829814d55477",
+      "promoted_at": "2026-12-02T09:27:25.8094267Z",
+      "text": "{\"fix\": \"d94b0ee013504d46932b3dc75fb0b77e\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "b969cfb8-534b-4e1f-86a0-1f7ec87116d7",
+      "agent_id": "Jules",
+      "conversation_id": "26b42c001a58a19eac2f396ee8e4ae74",
+      "promoted_at": "2026-12-02T09:27:25.3776788Z",
+      "text": "{\"fix\": \"d50b7df209e041e2b7bc5339acaced5d\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "d4a4724a-daab-4dd5-830b-2c2c0310304a",
+      "agent_id": "Mara",
+      "conversation_id": "41e6e83db91812779ba6ded01136e48d",
+      "promoted_at": "2026-12-02T09:27:24.9877344Z",
+      "text": "{\"fix\": \"db385f50ea094d77a93bc1dd0d2b0be5\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ],
+  "e1e06b0a-ca1a-4f06-89d5-b934c13479ef": [
+    {
+      "id": "babf7e0f-e032-479a-be02-ff5c7d7c2cb0",
+      "agent_id": "Jules",
+      "conversation_id": "f242913ccee92cfe1982cad310052e21",
+      "promoted_at": "2026-12-02T09:27:09.5870704Z",
+      "text": "{\"fix\": \"1936c087f04846f2bebfbd360ad28738\", \"device\": \"Parcel Desk\", \"alert\": \"BATCH-22\", \"answer\": \"Close the empty draft manifest and regenerate the dispatch batch.\", \"source\": \"KB-45 §1\", \"origin\": \"T-123\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "fbf3b679-900b-409c-8e71-91d94bb84b99",
+      "agent_id": "Ren",
+      "conversation_id": "e0fa0b39c7b4fea8a040d1ba7761b66a",
+      "promoted_at": "2026-12-02T09:27:04.5330423Z",
+      "text": "{\"fix\": \"6003e98430344cbca1fe2681a63495e4\", \"device\": \"Finch Mini\", \"alert\": \"INK-09\", \"answer\": \"Fit the amber ribbon cartridge, then run one ribbon test.\", \"source\": \"Specialist bulletin SB-09\", \"origin\": \"T-106\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "c1c48f37-f633-43af-ab30-59bd8913f6bd",
+      "agent_id": "Mara",
+      "conversation_id": "e37baaa2f95fe908b5dea4d55298b8f6",
+      "promoted_at": "2026-12-02T09:27:03.5233021Z",
+      "text": "{\"fix\": \"a615967650734a088da54f78f375b391\", \"device\": \"Lumen Reader\", \"alert\": \"CLOCK-08\", \"answer\": \"Enable network time, then resync the shift ledger.\", \"source\": \"KB-31 §1\", \"origin\": \"T-104\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "7c66402c-ec43-4cbe-9c36-af8b0eed5c51",
+      "agent_id": "Ren",
+      "conversation_id": "63e042079fd22111db04882114a0967a",
+      "promoted_at": "2026-12-02T09:27:03.0516195Z",
+      "text": "{\"fix\": \"abad7d790d394b95bf70aa6ca92db0dc\", \"device\": \"Beacon Dock\", \"alert\": \"SYNC-04\", \"answer\": \"Reconnect the dock to its assigned workspace and replay the pending batch.\", \"source\": \"KB-24 §1\", \"origin\": \"T-103\", \"author\": \"Ren\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "08c8e56a-b801-4581-9957-c6e26d5eb107",
+      "agent_id": "Jules",
+      "conversation_id": "a54f5349eacb424e4731938af65e4544",
+      "promoted_at": "2026-12-02T09:27:02.6470621Z",
+      "text": "{\"fix\": \"5ed2c87f785b4d68a4b9336cc7e6b18d\", \"device\": \"Atlas S2\", \"alert\": \"LABEL-17\", \"answer\": \"Select Gap media and run the two-label calibration.\", \"source\": \"KB-12 §2\", \"origin\": \"T-102\", \"author\": \"Jules\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    },
+    {
+      "id": "16269fbb-3688-45d8-b406-afff3f8b17a0",
+      "agent_id": "Mara",
+      "conversation_id": "3e5680e7dcd699404f2169c640236d0f",
+      "promoted_at": "2026-12-02T09:27:02.2573006Z",
+      "text": "{\"fix\": \"426ee3499b5c43b99e329a3c9f9d10bf\", \"device\": \"Atlas S1\", \"alert\": \"LABEL-17\", \"answer\": \"Reseat the blue guide, then print one alignment label.\", \"source\": \"KB-12 §1\", \"origin\": \"T-101\", \"author\": \"Mara\", \"status\": \"approved\", \"reviewer\": \"synthetic-review-policy\"}"
+    }
+  ]
+}

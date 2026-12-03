@@ -1,0 +1,41 @@
+{
+  "tenant": "Harbor depot",
+  "workspace": ".runtime/demo.json",
+  "serial": 7,
+  "fix": "237886f0789d41038b0b5b2e2f776453",
+  "memory": "d8fbfe6d-a589-48db-a958-f2a9815bca9a",
+  "events": {
+    "first": "3b60e3f1c2f840d4bd2a84887ca0aa27",
+    "approval": "0d5e4240031f4097ba17dc59430b11a3",
+    "reuse": "14836626b06f458b8242a9a63534e2e7",
+    "withdrawal": "3f9979d5f92f496b8d0d09a066e6b80a",
+    "after_withdrawal": "79f919d1edce4aecb3bd492c3e285bb2"
+  },
+  "receipts": {
+    "first": {
+      "written_at": "2026-12-02T10:20:00.889630+00:00",
+      "sha256": "c876d4474400f7b477978bfd80b4bea251c8bbec2009f5109754c5ba716436bd",
+      "canonical_json": "{\"agent\":\"Mara\",\"alert\":\"LABEL-17\",\"answer\":\"Reseat the blue guide, then print one alignment label.\",\"approval_event\":null,\"candidate\":\"237886f0789d41038b0b5b2e2f776453\",\"conversation\":\"6eb8d969e9981b06fffeb0f0dabd493c\",\"datapack\":\"073fa760-71c6-4e46-bc2e-59b058c443ec\",\"device\":\"Atlas S1\",\"event\":\"3b60e3f1c2f840d4bd2a84887ca0aa27\",\"expires_at\":null,\"id\":\"T-101\",\"kind\":\"decision\",\"memory\":null,\"ms\":695.444,\"origin\":null,\"reuse\":null,\"reviewer\":null,\"room\":\"desk\",\"route\":\"manual\",\"source\":\"KB-12 \u00a71\",\"steps\":[\"conversation_create\",\"context_search\",\"choose_procedure_llm\",\"verify_applicability\",\"queue_for_review\",\"queue_meko_turn\",\"record_resolution\"],\"tenant\":\"Harbor depot\",\"usage\":{\"completion_tokens\":1,\"prompt_tokens\":97,\"total_tokens\":98},\"version\":1,\"written_at\":\"2026-12-02T10:20:00.889630+00:00\"}"
+    },
+    "approval": {
+      "written_at": "2026-12-02T10:20:14.147677+00:00",
+      "sha256": "45b5f62fa1738becb94c7bb1e24f0700bce85d04d57b986f097205e702db0b2e",
+      "canonical_json": "{\"alert\":\"LABEL-17\",\"answer\":\"Reseat the blue guide, then print one alignment label.\",\"author\":\"Mara\",\"conversation\":\"6eb8d969e9981b06fffeb0f0dabd493c\",\"datapack\":\"073fa760-71c6-4e46-bc2e-59b058c443ec\",\"device\":\"Atlas S1\",\"event\":\"0d5e4240031f4097ba17dc59430b11a3\",\"expires_at\":\"2026-12-03T10:20:13.901022+00:00\",\"fix\":\"237886f0789d41038b0b5b2e2f776453\",\"kind\":\"approved\",\"memory\":\"d8fbfe6d-a589-48db-a958-f2a9815bca9a\",\"origin\":\"T-101\",\"reviewer\":\"local-demo-reviewer\",\"room\":\"desk\",\"source\":\"KB-12 \u00a71\",\"source_hash\":\"5e870dea9484554dc72b880e0c0e40925c42c9e3c570508f96b53d0425ad11a8\",\"tenant\":\"Harbor depot\",\"version\":1,\"written_at\":\"2026-12-02T10:20:14.147677+00:00\"}"
+    },
+    "reuse": {
+      "written_at": "2026-12-02T10:20:24.400494+00:00",
+      "sha256": "aadf5bfcef5506d1c9a9f0928c88a9c0877ff4cd33554d20b81a1cb71c67a491",
+      "canonical_json": "{\"agent\":\"Jules\",\"alert\":\"LABEL-17\",\"answer\":\"Reseat the blue guide, then print one alignment label.\",\"approval_event\":\"0d5e4240031f4097ba17dc59430b11a3\",\"candidate\":null,\"conversation\":\"6045a04de48042f57b554283f8ef89e1\",\"datapack\":\"073fa760-71c6-4e46-bc2e-59b058c443ec\",\"device\":\"Atlas S1\",\"event\":\"14836626b06f458b8242a9a63534e2e7\",\"expires_at\":\"2026-12-03T10:20:13.901022+00:00\",\"id\":\"T-107\",\"kind\":\"decision\",\"memory\":\"d8fbfe6d-a589-48db-a958-f2a9815bca9a\",\"ms\":180.753,\"origin\":\"T-101\",\"reuse\":\"237886f0789d41038b0b5b2e2f776453\",\"reviewer\":\"local-demo-reviewer\",\"room\":\"desk\",\"route\":\"reuse\",\"source\":\"KB-12 \u00a71\",\"steps\":[\"conversation_create\",\"memory_get_all\",\"queue_meko_turn\",\"record_resolution\"],\"tenant\":\"Harbor depot\",\"usage\":{\"completion_tokens\":0,\"prompt_tokens\":0,\"total_tokens\":0},\"version\":1,\"written_at\":\"2026-12-02T10:20:24.400494+00:00\"}"
+    },
+    "withdrawal": {
+      "written_at": "2026-12-02T10:20:35.197755+00:00",
+      "sha256": "fdbf87c10d7dcb319e3110986ce5a866e7002ab71170f5d350bb99011cc9b919",
+      "canonical_json": "{\"approval_event\":\"0d5e4240031f4097ba17dc59430b11a3\",\"current_version\":1,\"datapack\":\"073fa760-71c6-4e46-bc2e-59b058c443ec\",\"event\":\"3f9979d5f92f496b8d0d09a066e6b80a\",\"fix\":\"237886f0789d41038b0b5b2e2f776453\",\"kind\":\"revoked\",\"memory\":\"d8fbfe6d-a589-48db-a958-f2a9815bca9a\",\"origin\":\"T-101\",\"reviewer\":\"local-demo-reviewer\",\"room\":\"desk\",\"tenant\":\"Harbor depot\",\"version\":1,\"written_at\":\"2026-12-02T10:20:35.197755+00:00\"}"
+    },
+    "after_withdrawal": {
+      "written_at": "2026-12-02T10:20:36.002114+00:00",
+      "sha256": "61e0255b1e5a4a4bb0bd6411d9cf5162d351878f19720ab9af63fb4e0e50007f",
+      "canonical_json": "{\"agent\":\"Jules\",\"alert\":\"LABEL-17\",\"answer\":\"Reseat the blue guide, then print one alignment label.\",\"approval_event\":null,\"candidate\":\"3b4a813390074eafa559ae8991f2796a\",\"conversation\":\"d1333c97bdb746150e5b211380e9f58d\",\"datapack\":\"073fa760-71c6-4e46-bc2e-59b058c443ec\",\"device\":\"Atlas S1\",\"event\":\"79f919d1edce4aecb3bd492c3e285bb2\",\"expires_at\":null,\"id\":\"T-107\",\"kind\":\"decision\",\"memory\":null,\"ms\":613.487,\"origin\":null,\"reuse\":null,\"reviewer\":null,\"room\":\"desk\",\"route\":\"manual\",\"source\":\"KB-12 \u00a71\",\"steps\":[\"conversation_create\",\"context_search\",\"choose_procedure_llm\",\"verify_applicability\",\"queue_for_review\",\"queue_meko_turn\",\"record_resolution\"],\"tenant\":\"Harbor depot\",\"usage\":{\"completion_tokens\":1,\"prompt_tokens\":97,\"total_tokens\":98},\"version\":1,\"written_at\":\"2026-12-02T10:20:36.002114+00:00\"}"
+    }
+  }
+}

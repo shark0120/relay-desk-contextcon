@@ -1,0 +1,194 @@
+{
+  "T-101": {
+    "action": "A",
+    "answer": "Reseat the blue guide, then print one alignment label.",
+    "source": "KB-12 §1",
+    "cohort": "first"
+  },
+  "T-102": {
+    "action": "B",
+    "answer": "Select Gap media and run the two-label calibration.",
+    "source": "KB-12 §2",
+    "cohort": "first"
+  },
+  "T-103": {
+    "action": "C",
+    "answer": "Reconnect the dock to its assigned workspace and replay the pending batch.",
+    "source": "KB-24 §1",
+    "cohort": "first"
+  },
+  "T-104": {
+    "action": "D",
+    "answer": "Enable network time, then resync the shift ledger.",
+    "source": "KB-31 §1",
+    "cohort": "first"
+  },
+  "T-105": {
+    "action": "E",
+    "answer": "Close the empty draft manifest and regenerate the dispatch batch.",
+    "source": "KB-45 §1",
+    "cohort": "first"
+  },
+  "T-106": {
+    "action": "F",
+    "answer": "Fit the amber ribbon cartridge, then run one ribbon test.",
+    "source": "Specialist bulletin SB-09",
+    "cohort": "first"
+  },
+  "T-107": {
+    "action": "A",
+    "answer": "Reseat the blue guide, then print one alignment label.",
+    "source": "KB-12 §1",
+    "cohort": "repeat"
+  },
+  "T-108": {
+    "action": "B",
+    "answer": "Select Gap media and run the two-label calibration.",
+    "source": "KB-12 §2",
+    "cohort": "repeat"
+  },
+  "T-109": {
+    "action": "C",
+    "answer": "Reconnect the dock to its assigned workspace and replay the pending batch.",
+    "source": "KB-24 §1",
+    "cohort": "repeat"
+  },
+  "T-110": {
+    "action": "D",
+    "answer": "Enable network time, then resync the shift ledger.",
+    "source": "KB-31 §1",
+    "cohort": "repeat"
+  },
+  "T-111": {
+    "action": "E",
+    "answer": "Close the empty draft manifest and regenerate the dispatch batch.",
+    "source": "KB-45 §1",
+    "cohort": "repeat"
+  },
+  "T-112": {
+    "action": "F",
+    "answer": "Fit the amber ribbon cartridge, then run one ribbon test.",
+    "source": "Specialist bulletin SB-09",
+    "cohort": "repeat"
+  },
+  "T-113": {
+    "action": "A",
+    "answer": "Reseat the blue guide, then print one alignment label.",
+    "source": "KB-12 §1",
+    "cohort": "repeat"
+  },
+  "T-114": {
+    "action": "B",
+    "answer": "Select Gap media and run the two-label calibration.",
+    "source": "KB-12 §2",
+    "cohort": "repeat"
+  },
+  "T-115": {
+    "action": "C",
+    "answer": "Reconnect the dock to its assigned workspace and replay the pending batch.",
+    "source": "KB-24 §1",
+    "cohort": "repeat"
+  },
+  "T-116": {
+    "action": "D",
+    "answer": "Enable network time, then resync the shift ledger.",
+    "source": "KB-31 §1",
+    "cohort": "repeat"
+  },
+  "T-117": {
+    "action": "E",
+    "answer": "Close the empty draft manifest and regenerate the dispatch batch.",
+    "source": "KB-45 §1",
+    "cohort": "repeat"
+  },
+  "T-118": {
+    "action": "F",
+    "answer": "Fit the amber ribbon cartridge, then run one ribbon test.",
+    "source": "Specialist bulletin SB-09",
+    "cohort": "repeat"
+  },
+  "T-119": {
+    "action": "A",
+    "answer": "Reseat the blue guide, then print one alignment label.",
+    "source": "KB-12 §1",
+    "cohort": "repeat"
+  },
+  "T-120": {
+    "action": "B",
+    "answer": "Select Gap media and run the two-label calibration.",
+    "source": "KB-12 §2",
+    "cohort": "repeat"
+  },
+  "T-121": {
+    "action": "C",
+    "answer": "Reconnect the dock to its assigned workspace and replay the pending batch.",
+    "source": "KB-24 §1",
+    "cohort": "repeat"
+  },
+  "T-122": {
+    "action": "D",
+    "answer": "Enable network time, then resync the shift ledger.",
+    "source": "KB-31 §1",
+    "cohort": "repeat"
+  },
+  "T-123": {
+    "action": "E",
+    "answer": "Close the empty draft manifest and regenerate the dispatch batch.",
+    "source": "KB-45 §1",
+    "cohort": "repeat"
+  },
+  "T-124": {
+    "action": "F",
+    "answer": "Fit the amber ribbon cartridge, then run one ribbon test.",
+    "source": "Specialist bulletin SB-09",
+    "cohort": "repeat"
+  },
+  "T-125": {
+    "action": "A",
+    "answer": "Reseat the blue guide, then print one alignment label.",
+    "source": "KB-12 §1",
+    "cohort": "repeat"
+  },
+  "T-126": {
+    "action": "B",
+    "answer": "Select Gap media and run the two-label calibration.",
+    "source": "KB-12 §2",
+    "cohort": "repeat"
+  },
+  "T-127": {
+    "action": "C",
+    "answer": "Reconnect the dock to its assigned workspace and replay the pending batch.",
+    "source": "KB-24 §1",
+    "cohort": "repeat"
+  },
+  "T-128": {
+    "action": "D",
+    "answer": "Enable network time, then resync the shift ledger.",
+    "source": "KB-31 §1",
+    "cohort": "repeat"
+  },
+  "T-129": {
+    "action": "E",
+    "answer": "Close the empty draft manifest and regenerate the dispatch batch.",
+    "source": "KB-45 §1",
+    "cohort": "repeat"
+  },
+  "T-130": {
+    "action": "F",
+    "answer": "Fit the amber ribbon cartridge, then run one ribbon test.",
+    "source": "Specialist bulletin SB-09",
+    "cohort": "repeat"
+  },
+  "T-131": {
+    "action": "?",
+    "source": "",
+    "answer": "Escalate for specialist review.",
+    "cohort": "unknown"
+  },
+  "T-132": {
+    "action": "?",
+    "source": "",
+    "answer": "Escalate for specialist review.",
+    "cohort": "unknown"
+  }
+}

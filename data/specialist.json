@@ -1,0 +1,9 @@
+[
+  {
+    "device": "Finch Mini",
+    "alert": "INK-09",
+    "source": "Specialist bulletin SB-09",
+    "answer": "Fit the amber ribbon cartridge, then run one ribbon test.",
+    "action": "F"
+  }
+]

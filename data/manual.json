@@ -1,0 +1,37 @@
+[
+  {
+    "device": "Atlas S1",
+    "alert": "LABEL-17",
+    "source": "KB-12 §1",
+    "answer": "Reseat the blue guide, then print one alignment label.",
+    "action": "A"
+  },
+  {
+    "device": "Atlas S2",
+    "alert": "LABEL-17",
+    "source": "KB-12 §2",
+    "answer": "Select Gap media and run the two-label calibration.",
+    "action": "B"
+  },
+  {
+    "device": "Beacon Dock",
+    "alert": "SYNC-04",
+    "source": "KB-24 §1",
+    "answer": "Reconnect the dock to its assigned workspace and replay the pending batch.",
+    "action": "C"
+  },
+  {
+    "device": "Lumen Reader",
+    "alert": "CLOCK-08",
+    "source": "KB-31 §1",
+    "answer": "Enable network time, then resync the shift ledger.",
+    "action": "D"
+  },
+  {
+    "device": "Parcel Desk",
+    "alert": "BATCH-22",
+    "source": "KB-45 §1",
+    "answer": "Close the empty draft manifest and regenerate the dispatch batch.",
+    "action": "E"
+  }
+]

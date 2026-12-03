@@ -1,0 +1,9 @@
+[
+  {
+    "id": "F-201",
+    "device": "Parcel Desk",
+    "alert": "BATCH-22",
+    "agent": "Ren",
+    "message": "I already closed the empty draft manifest and regenerated the dispatch batch. The export is still empty."
+  }
+]

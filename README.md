@@ -8,7 +8,7 @@ Mara solves a synthetic label-alignment ticket. A reviewer approves the sourced 
 
 ## Try the browser viewer
 
-Open `docs/index.html` locally or serve the release from localhost and open `/docs/`. Select one of the five recorded events. **Verify stored SHA-256** recomputes the digest over the exact UTF-8 receipt in your browser. This interactive viewer works against exported synthetic receipts. The live queue below executes Meko, inference, review and YSQL commits.
+Open `docs/index.html` locally or serve the release from localhost and open `/docs/`. **Work the queue** steps through all 32 recorded tickets under three lookup methods. Select one of the five recorded events. **Verify stored SHA-256** recomputes the digest over the exact UTF-8 receipt in your browser. This interactive viewer works against exported synthetic receipts. The live queue below executes Meko, inference, review and YSQL commits.
 
 ## Reproduce on Windows x64
 
@@ -30,9 +30,14 @@ Meko Local 1.20261126.1 uses SQLite and sqlite-vec for conversations, per-tenant
 ```powershell
 python -B -S verify_judge_film.py
 python -B -S verify_retrieval.py evidence/promoted-10
+python -B -S build_replay.py
 .runtime/venv/Scripts/python.exe -B benchmark.py --rounds 10 --compare-retrieval --out .runtime/my-study
 ```
 
-The first two commands need standard Python only. The second regenerates `rounds.csv` from the individual traces. The third is a fresh run against Meko Local and the pinned model. Each historical arm used 32 synthetic tickets × 10 rounds. Compared with no memory, promoted-first Meko used 2,920 versus 23,460 model tokens on 240 repeat observations. It took 16.41 versus 65.32 seconds and used 1,070 versus 1,050 steps. First occurrences were slower with Meko. The receipt walkthrough and this benchmark have separate workspaces and timing boundaries. [Per-ticket observations](evidence/promoted-10/tickets.jsonl) · [All cohorts](evidence/promoted-10/summary.csv)
+The first two commands need standard Python only. The second regenerates `rounds.csv` from the individual traces. The third rebuilds the ticket replay in `docs/index.html` from the same traces. The fourth is a fresh run against Meko Local and the pinned model. Each historical arm used 32 synthetic tickets × 10 rounds. Compared with no memory, promoted-first Meko used 2,920 versus 23,460 model tokens on 240 repeat observations. It took 16.41 versus 65.32 seconds and used 1,070 versus 1,050 steps. First occurrences were slower with Meko.
+
+The time saving depends on lookup order. A third arm ran a Meko context search before checking promoted fixes. Its repeats used the same 2,920 tokens but took 68.51 seconds, slightly longer than no memory, and its full run took 106.03 versus 87.11 seconds. The faster arm first checks approved fixes for the exact device and alert. Decisions were identical in every round, so ten rounds describe timing rather than ten independent samples. `relay.py` has changed since this run; the source hashes recorded in `config.json` identify the version that was measured.
+
+The receipt walkthrough and this benchmark have separate workspaces and timing boundaries. [Per-ticket observations](evidence/promoted-10/tickets.jsonl) · [All cohorts](evidence/promoted-10/summary.csv)
 
 Original Relay Desk code, documentation and synthetic examples are released under the root MIT license. External dependencies retain their upstream terms and are downloaded separately. [Upstream projects](NOTICE.md). Codex assisted software, tests, fixtures and copy. The film uses synthetic English narration over real local interactions.
